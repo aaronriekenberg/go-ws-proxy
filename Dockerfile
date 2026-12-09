@@ -1,5 +1,5 @@
 # Build stage
-FROM golang:1.27.4 as build
+FROM golang:1.27.5 as build
 
 # Copy source code
 WORKDIR /go/src/app
